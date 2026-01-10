@@ -14,6 +14,7 @@ It recreates the familiar Spotify layout with a fixed header, sidebar library, s
   - Popular Albums & Singles
   - Popular Radio
   - Featured Charts
+- Responsive Layout for different Screen Sizes.
 - Interactive top search bar with Font Awesome icons.
 - Library area with “Create playlist” and “Browse podcasts” call-to-action boxes.
 - Custom scrollbars for main content and horizontal card rows.
