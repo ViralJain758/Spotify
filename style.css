@@ -799,3 +799,118 @@ a{
 .cards-container::-webkit-scrollbar-thumb:active {
   background: transparent;
 }
+
+@media (max-width: 768px) {
+
+  body {
+    overflow: auto;
+  }
+
+  .header {
+    padding: 0 0.5rem;
+  }
+
+  .search-bar {
+    width: 100%;
+    max-width: 252px;
+    margin-right: 2rem;
+  }
+
+  .browse {
+    display: none;
+  }
+
+  .top,
+  .top-badges {
+    display: none;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    margin-top: 64px;
+    height: auto;
+    padding: 0;
+  }
+
+  .main-content {
+    padding: 0 1rem;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .cards-container {
+    gap: 0.5rem;
+  }
+
+  .card {
+    min-width: 140px;
+    max-width: 140px;
+  }
+
+  .artist img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+
+  .credits {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  /* Music Player */
+  .music-player {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem 0;
+  }
+
+  .album,
+  .player,
+  .controls {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .controls {
+    margin: 0.5rem 0;
+  }
+
+  .volume-slider {
+    width: 80px;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .sidebar {
+    width: 260px;
+  }
+
+  .search-bar {
+    width: 300px;
+  }
+
+  .card {
+    min-width: 160px;
+    max-width: 160px;
+  }
+
+  .artist img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+}
