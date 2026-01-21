@@ -3,7 +3,15 @@
 A front-end clone of the Spotify Web Player home screen, built with HTML, CSS, and vanilla JavaScript.  
 It recreates the familiar Spotify layout with a fixed header, sidebar library, scrollable content sections, and a sticky bottom music player bar.
 
-## 🚀 Features
+---
+
+## Live Demo
+
+https://spotify-viraljain.netlify.app/
+
+---
+
+##  Features
 
 - Spotify-like layout with header, sidebar, main content, and bottom player.
 - Fixed header and music player that stay visible while scrolling.
@@ -24,7 +32,7 @@ It recreates the familiar Spotify layout with a fixed header, sidebar library, s
 - Footer with Company, Communities, Useful Links, and Spotify Plans sections.
 - Credits section: `© 2025 Spotify AB` and `Made by Viral Jain`.
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **HTML5** – Structure and layout.
 - **CSS3** – Flexbox-based layout, gradients, custom scrollbars, hover effects.
@@ -41,7 +49,7 @@ It recreates the familiar Spotify layout with a fixed header, sidebar library, s
 ├── script.js # Slider logic & future player logic
 └── assets/ # Images and icons (cards, artists, albums, controls, logo
 ```
-## 📸 Screens / Sections
+##  Screens / Sections
 
 - Header with Spotify logo, Home button, Search bar, notification & friends icons, user avatar.
 - Sidebar “Your Library” with CTAs and legal/privacy links.
@@ -52,7 +60,7 @@ It recreates the familiar Spotify layout with a fixed header, sidebar library, s
   - Progress bar with current/total time labels
   - Volume control and extra player icons.
 
-## ▶️ Getting Started
+##  Getting Started
 
 1. **Clone the repo**
 ```
@@ -67,7 +75,7 @@ cd Spotify
 
 No build tools or backend are required.
 
-## 🔧 Customization
+##  Customization
 
 - Replace images in the `assets/` folder with your own covers, artists, and icons.
 - Update text content (titles, subtitles, footer links) directly in `index.html`.
@@ -77,7 +85,7 @@ No build tools or backend are required.
 - Sync play/pause with the progress bar and time labels.
 - Change track when clicking on cards.
 
-## 📜 Disclaimer
+##  Disclaimer
 
 This project is for **educational and personal portfolio** purposes only.  
 It is **not** affiliated with Spotify AB. All trademarks and brand names belong to their respective owners.
