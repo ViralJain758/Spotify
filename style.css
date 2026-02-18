@@ -1,20 +1,19 @@
-body{
-  font-family: 'Montserrat', sans-serif;
+body {
+  font-family: "Montserrat", sans-serif;
   margin: 0;
   background-color: black;
   color: white;
   overflow: hidden;
 }
 
-.main{
+.main {
   display: flex;
   margin-top: 52px;
   height: calc(100vh - 167px);
   padding: 0.5rem;
-
 }
 
-.header{
+.header {
   background-color: black;
   height: 64px;
   display: flex;
@@ -27,12 +26,12 @@ body{
   z-index: 1000;
 }
 
-.logo{
+.logo {
   font-size: 33px;
   cursor: pointer;
 }
 
-.header-options{
+.header-options {
   display: flex;
 }
 
@@ -47,23 +46,22 @@ body{
   font-size: 1.25rem;
 }
 
-
 .home:hover {
   transform: scale(1.05);
   background-color: #252525;
   cursor: pointer;
-  transition: transform 0.2s, background-color 0.2s;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
 }
 
-
-
-.search-bar{
+.search-bar {
   position: relative;
   margin-left: 0.5rem;
   width: 474px;
 }
 
-.search-bar i{
+.search-bar i {
   position: absolute;
   left: 10px;
   top: 30%;
@@ -72,7 +70,7 @@ body{
   cursor: pointer;
 }
 
-.search{
+.search {
   width: 100%;
   margin-top: 0.15rem;
   height: 3rem;
@@ -82,21 +80,20 @@ body{
   border-radius: 25px;
   box-sizing: border-box;
   background-color: rgb(30, 30, 30);
-  color: #fefefe; 
+  color: #fefefe;
 }
 
 .search::placeholder {
   color: #aaa;
 }
 
-
-.search:hover{
+.search:hover {
   background-color: #282828;
   border: 0.75px solid #444;
   transition: 0.7s;
 }
 
-.browse{
+.browse {
   position: absolute;
   top: 27%;
   right: 1rem;
@@ -105,12 +102,12 @@ body{
   padding-left: 0.7rem;
 }
 
-.browse:hover{
+.browse:hover {
   opacity: 1;
   transition: 0.2s;
 }
 
-.top{
+.top {
   display: flex;
   align-items: center;
   gap: 22px;
@@ -118,20 +115,20 @@ body{
   margin-right: 52px;
 }
 
-.top > i{
+.top > i {
   opacity: 0.7;
 }
 
-.top > i:hover{
+.top > i:hover {
   opacity: 1;
   transition: 0.2s;
 }
 
-.top-badges{
+.top-badges {
   display: flex;
 }
 
-.user-profile{
+.user-profile {
   position: relative;
   display: flex;
   right: 2rem;
@@ -143,31 +140,31 @@ body{
   border-radius: 50%;
 }
 
-.user-profile img{
+.user-profile img {
   width: 2rem;
   height: 2rem;
   border-radius: 50%;
   padding: 0.5rem;
 }
 
-.user-profile:hover{
+.user-profile:hover {
   scale: 1.05;
   transition: 0.2s;
 }
 
-.sidebar{
-  background-color:rgb(18, 18, 18);
+.sidebar {
+  background-color: rgb(18, 18, 18);
   width: 331px;
   border-radius: 0.5rem;
   margin: 0.25rem 0.25rem 0.25rem 0;
 }
 
-a{
+a {
   text-decoration: none;
   color: white;
 }
 
-.library{
+.library {
   background-color: rgb(18, 18, 18);
   border-radius: 0.75rem;
   height: 100%;
@@ -176,48 +173,47 @@ a{
   overflow: auto;
 }
 
-.options{
+.options {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.lib-option img{
+.lib-option img {
   width: 1.25rem;
   height: 1.25rem;
   margin-right: 12px;
-
 }
 
-.icons{
+.icons {
   font-size: 1.25rem;
   display: flex;
 }
 
-.nav-option{
+.nav-option {
   line-height: 2.5rem;
   opacity: 0.7;
   padding: 0.5rem 0.75rem;
 }
 
-.nav-option:hover{
+.nav-option:hover {
   opacity: 1;
   cursor: pointer;
   transition: 0.2s;
 }
 
-.icons i{
+.icons i {
   opacity: 0.7;
   margin-right: 1rem;
 }
 
-.icons i:hover{
+.icons i:hover {
   opacity: 1;
   cursor: pointer;
   transition: 0.2s;
 }
 
-.box{
+.box {
   height: 7rem;
   background-color: rgb(30, 30, 30);
   border-radius: 0.75rem;
@@ -225,18 +221,18 @@ a{
   padding: 0.75rem 1rem;
 }
 
-.box-p1{
+.box-p1 {
   font-size: 1rem;
   font-weight: 500;
 }
 
-.box-p2{
+.box-p2 {
   font-size: 0.8rem;
   opacity: 0.9;
   margin-bottom: 1.5rem;
 }
 
-.badge{
+.badge {
   background-color: white;
   border: none;
   color: black;
@@ -249,29 +245,29 @@ a{
   display: inline-block;
 }
 
-.badge i{
+.badge i {
   font-size: 1rem;
   font-weight: 10;
 }
 
-.badge:hover{
+.badge:hover {
   cursor: pointer;
-  scale:1.05;
+  scale: 1.05;
   background-color: rgb(220, 220, 220);
   transition: 0.2s;
 }
 
-.dark-badge{
+.dark-badge {
   background-color: black;
   color: rgb(222, 222, 222);
 }
 
-.dark-badge:hover{
+.dark-badge:hover {
   background-color: black;
   color: white;
 }
 
-.links{
+.links {
   margin-top: 7rem;
   margin-bottom: 1rem;
   margin-left: 0.75rem;
@@ -280,14 +276,14 @@ a{
   gap: 0.85rem;
 }
 
-.sidelink{
+.sidelink {
   display: block;
   font-size: 0.7rem;
   color: #b3b3b3;
   margin-bottom: 0.4rem;
 }
 
-.lang-btn{
+.lang-btn {
   background-color: transparent;
   border: 1px solid gray;
   color: white;
@@ -300,34 +296,34 @@ a{
   margin-left: 0.75rem;
 }
 
-.lang-btn:hover{
+.lang-btn:hover {
   border-color: white;
   scale: 1.05;
   transition: 0.2s;
 }
 
-.lang-btn i{
+.lang-btn i {
   margin-right: 0.25rem;
   height: 1rem;
   width: 1rem;
 }
 
-@media (max-width: 1000px){
-  .hide{
+@media (max-width: 1000px) {
+  .hide {
     display: none;
   }
 }
 
-.main-content{
-  background: linear-gradient(to bottom, rgb(30,30,30), rgb(18,18,18) 30%);
-  flex:1;
+.main-content {
+  background: linear-gradient(to bottom, rgb(30, 30, 30), rgb(18, 18, 18) 30%);
+  flex: 1;
   border-radius: 0.5rem;
   margin: 0.25rem 0 -1.15rem 0.25rem;
   overflow: auto;
   padding: 0 0 0 2rem;
 }
 
-.headings{
+.headings {
   font-size: 1.5rem;
   font-weight: 700;
   margin-left: 0.85rem;
@@ -335,7 +331,7 @@ a{
   margin-bottom: 1rem;
 }
 
-.card{
+.card {
   min-width: 10.5rem;
   max-width: 10.5rem;
   border-radius: 0.25rem;
@@ -343,53 +339,53 @@ a{
   margin-bottom: 1.5rem;
 }
 
-.artist img{
+.artist img {
   width: 175px;
   height: 175px;
   object-fit: cover;
   border-radius: 50%;
 }
 
-.artist:hover{
-  img{
+.artist:hover {
+  img {
     box-shadow: 0 0.5rem 0.5rem rgba(20, 20, 20, 0.7);
     transition: 0.2s;
   }
 }
 
-.card:hover{
+.card:hover {
   background-color: rgb(35, 35, 35);
   cursor: pointer;
   transition: 0.2s;
 }
 
-.cards-container{
+.cards-container {
   display: flex;
   flex-wrap: nowrap;
   overflow-x: auto;
-} 
+}
 
-.card-image{
+.card-image {
   width: 100%;
   border-radius: 0.25rem;
 }
 
-.card-title{
+.card-title {
   font-weight: 600;
   margin-top: 0.25rem;
 }
 
-.card-subtitle{
+.card-subtitle {
   font-size: 0.85rem;
   opacity: 0.8;
 }
 
-.footer{
+.footer {
   margin-top: 6rem;
   height: 300px;
 }
 
-.footer-links{
+.footer-links {
   display: flex;
   align-items: top;
   justify-content: space-between;
@@ -399,121 +395,132 @@ a{
   border-bottom: #666 0.5px solid;
 }
 
-.communities-link, .company-link, .useful-link, .spotify-plans{
+.communities-link,
+.company-link,
+.useful-link,
+.spotify-plans {
   display: flex;
   flex-direction: column;
 }
 
-.footer-links a{
+.footer-links a {
   font-size: 0.85rem;
   color: #b3b3b3;
   margin-bottom: 0.5rem;
 }
 
-.footer-links a:hover{
+.footer-links a:hover {
   color: white;
   cursor: pointer;
   transition: 0.2s;
 }
 
-.credits{
+.credits {
   display: flex;
   justify-content: space-between;
   margin-right: 2rem;
 }
 
-.copyright{
+.copyright {
   font-size: 0.75rem;
   color: #b3b3b3;
   margin-top: 2.5rem;
 }
 
-.line{
+.line {
   width: 90%;
   height: 10%;
 }
 
-.music-player{
+.music-player {
   background-color: black;
-  position:fixed;
-  bottom:0;
-  width:100%;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
   z-index: 1000;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 88px;
-
 }
 
-.album{
+.album {
   width: 25%;
   display: flex;
   align-items: center;
   margin-left: 0.5rem;
 }
 
-.album-art{
+.album-art {
   height: 3.5rem;
   width: 3.5rem;
   border-radius: 0.15rem;
   margin-right: 1rem;
 }
 
-.track-info{
+.track-details {
+  display: flex;
+}
+
+.track-info {
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 0.25rem;
 }
 
-.track-title{
+.track-title {
   font-size: 0.9rem;
   font-weight: 600;
   margin: 0;
 }
 
-.track-artist{
+.track-artist {
   font-size: 0.75rem;
   opacity: 0.8;
   margin: 0;
 }
 
-.album-icons{
+.album-icons {
   display: flex;
   align-items: center;
   margin-left: 1rem;
 }
 
-.album-icon1{
+.album-icon1 {
   height: 1.3rem;
   width: 1.3rem;
   margin-left: 0.75rem;
   opacity: 0.8;
 }
 
-.album-icon2{
+.album-icon2 {
   height: 2rem;
   width: 2rem;
   margin-left: 0.5rem;
   opacity: 0.8;
 }
 
-.album-icon1:hover, .album-icon2:hover{
+.album-icons i {
+  display: none;
+}
+
+.album-icon1:hover,
+.album-icon2:hover {
   opacity: 1;
   cursor: pointer;
   transition: 0.2s;
 }
 
-.player{
+.player {
   width: 50%;
 }
 
-.controls{
+.controls {
   width: 25%;
 }
 
-.player-controls{
+.player-controls {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -521,30 +528,31 @@ a{
   margin-bottom: 0.75rem;
 }
 
-.player-control-icon{
+.player-control-icon {
   height: 0.85rem;
   opacity: 0.7;
 }
 
-.pause{
+.pause {
   height: 2rem;
   opacity: 1;
 }
 
-.player-control-icon:hover{
+.player-control-icon:hover {
   opacity: 1;
   cursor: pointer;
   scale: 1.1;
   transition: 0.2s;
 }
 
-.progress-bar{
+.progress-bar {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.current-time, .total-time{
+.current-time,
+.total-time {
   font-size: 0.75rem;
   opacity: 0.8;
   margin: 0 0.5rem;
@@ -554,7 +562,7 @@ a{
   -webkit-appearance: none;
   appearance: none;
   height: 4px;
-  width:62%;
+  width: 62%;
   background: #ccc; /* Greyish track */
   border-radius: 3px;
   outline: none;
@@ -571,16 +579,20 @@ a{
   border-radius: 50%;
   cursor: pointer;
   opacity: 0; /* Hidden by default */
-  transition: opacity 0.2s ease, background-color 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
   margin-top: -5px; /* Center thumb vertically */
 }
 
 .progress-slider::-webkit-slider-runnable-track {
   height: 4px;
-  background: linear-gradient(to right, 
-    #fff var(--progress-level, 0%), 
+  background: linear-gradient(
+    to right,
+    #fff var(--progress-level, 0%),
     #ddd var(--progress-level, 0%),
-    #555 0%);
+    #555 0%
+  );
   border-radius: 3px;
 }
 
@@ -599,7 +611,9 @@ a{
   border-radius: 50%;
   cursor: pointer;
   opacity: 0;
-  transition: opacity 0.2s ease, background-color 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
   border: 0;
 }
 
@@ -616,10 +630,12 @@ a{
 }
 
 .progress-slider:hover::-webkit-slider-runnable-track {
-  background: linear-gradient(to right, 
-    #1bd760 var(--progress-level, 0%), 
+  background: linear-gradient(
+    to right,
+    #1bd760 var(--progress-level, 0%),
     #ddd var(--progress-level, 0%),
-    #ccc 0%);
+    #ccc 0%
+  );
 }
 
 .progress-slider:hover::-moz-range-thumb {
@@ -631,7 +647,7 @@ a{
   background: #1bd760;
 }
 
-.controls{
+.controls {
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -639,36 +655,36 @@ a{
   margin-right: 1rem;
 }
 
-.control-icon1{
+.control-icon1 {
   height: 2.5rem;
   opacity: 0.7;
 }
 
-
-.control-icon2{
+.control-icon2 {
   height: 2.2rem;
   opacity: 0.7;
 }
 
-
-.control-icon3{
+.control-icon3 {
   height: 1.35rem;
   opacity: 0.7;
 }
 
-
-.control-icon4{
+.control-icon4 {
   height: 0.85rem;
   opacity: 0.7;
 }
 
-
-.control-icon5{
+.control-icon5 {
   height: 2.5rem;
   opacity: 0.7;
 }
 
-.control-icon1:hover, .control-icon2:hover, .control-icon3:hover, .control-icon4:hover, .control-icon5:hover{
+.control-icon1:hover,
+.control-icon2:hover,
+.control-icon3:hover,
+.control-icon4:hover,
+.control-icon5:hover {
   opacity: 1;
   cursor: pointer;
   transition: 0.2s;
@@ -694,16 +710,20 @@ a{
   border-radius: 50%;
   cursor: pointer;
   opacity: 0; /* Hidden by default */
-  transition: opacity 0.2s ease, background-color 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
   margin-top: -5px; /* Center thumb vertically */
 }
 
 .volume-slider::-webkit-slider-runnable-track {
   height: 4px;
-  background: linear-gradient(to right, 
-    #fff var(--volume-level, 0%), 
+  background: linear-gradient(
+    to right,
+    #fff var(--volume-level, 0%),
     #ddd var(--volume-level, 0%),
-    #555 0%);
+    #555 0%
+  );
   border-radius: 3px;
 }
 
@@ -722,7 +742,9 @@ a{
   border-radius: 50%;
   cursor: pointer;
   opacity: 0;
-  transition: opacity 0.2s ease, background-color 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
   border: 0;
 }
 
@@ -739,10 +761,12 @@ a{
 }
 
 .volume-slider:hover::-webkit-slider-runnable-track {
-  background: linear-gradient(to right, 
-    #1bd760 var(--volume-level, 0%), 
+  background: linear-gradient(
+    to right,
+    #1bd760 var(--volume-level, 0%),
     #ddd var(--volume-level, 0%),
-    #555 0%);
+    #555 0%
+  );
 }
 
 .volume-slider:hover::-moz-range-thumb {
@@ -753,7 +777,6 @@ a{
 .volume-slider:hover::-moz-range-progress {
   background: #1bd760;
 }
-
 
 .main-content::-webkit-scrollbar {
   width: 13px;
@@ -800,8 +823,7 @@ a{
   background: transparent;
 }
 
-@media (max-width: 768px) {
-
+@media (max-width: 1024px) {
   body {
     overflow: auto;
   }
@@ -810,6 +832,39 @@ a{
     padding: 0 0.5rem;
   }
 
+  .sidebar {
+    width: 260px;
+  }
+
+  .search-bar {
+    width: 300px;
+  }
+
+  .card {
+    min-width: 160px;
+    max-width: 160px;
+  }
+
+  .artist img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .controls {
+    margin: 0.5rem 0;
+  }
+
+  .volume-slider {
+    width: 80px;
+  }
+}
+
+@media (max-width: 768px) {
   .search-bar {
     width: 100%;
     max-width: 252px;
@@ -874,43 +929,33 @@ a{
   }
 
   .album,
-  .player,
-  .controls {
-    width: 100%;
-    justify-content: center;
+  .player {
+    width: 90%;
+    justify-content: space-between;
   }
 
-  .controls {
-    margin: 0.5rem 0;
+  .progress-slider {
+    width: 90%;
   }
 
-  .volume-slider {
-    width: 80px;
-  }
-}
-
-@media (max-width: 1024px) {
-
-  .sidebar {
-    width: 260px;
+  .current-time,
+  .total-time,
+  .controls,
+  .volume-slider,
+  .player-control-icon {
+    display: none;
   }
 
-  .search-bar {
-    width: 300px;
+  .album-icons i {
+    font-size: 1.25rem;
+    margin-left: 0.75rem;
+    opacity: 0.8;
+    display: inline;
   }
 
-  .card {
-    min-width: 160px;
-    max-width: 160px;
-  }
-
-  .artist img {
-    width: 160px;
-    height: 160px;
-  }
-
-  .footer-links {
-    flex-wrap: wrap;
-    gap: 2rem;
+  .album-icons i:hover {
+    opacity: 1;
+    cursor: pointer;
+    transition: 0.2s;
   }
 }
